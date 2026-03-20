@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+
+# HTML (on ne veut versionner que les scripts)
+html/
+index.html
+
+# OS
+.DS_Store
+Thumbs.db
